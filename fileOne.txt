@@ -2,3 +2,8 @@ This is file one.
 Added a new feature.
 Fixed a bug in file one.
 Added another feature through branch feature.
+
+
+Added New feauture through branch feature2.
+
+Added new feature in master branch.
